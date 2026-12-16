@@ -1,0 +1,16 @@
+
+# Model checkpoints disimpan di Hugging Face
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rahasia dan konfigurasi lokal
+.streamlit/secrets.toml
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
