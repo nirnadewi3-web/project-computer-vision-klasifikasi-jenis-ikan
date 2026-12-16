@@ -1,4 +1,0 @@
-Model,Parameter (juta),GMACs,Inferensi (ms/citra),Waktu latih per fold (menit)
-ViT-B/16,85.8,17.56,17.78,1.69
-ViT-B/32,87.46,4.41,7.54,1.7
-ResNet-50,23.52,4.09,7.11,2.28
